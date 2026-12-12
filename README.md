@@ -4,6 +4,7 @@ To Enable USB Keyboards:
 1. Download enable_lepton_kbd.sh to your Steam Frame
 2. SSH into the Frame where you have the scripts (or run them directly from the Frame itself).
 3. Run command "bash enable_lepton_kbd.sh"
+4. Ensure your X-Arcade dongle or USB Keyboard are plugged into the Steam Frame's USB-C port before launching a Lepton based game such as Pinball FX VR.
 
 To Disable USB Keyboards (not tested but created by Gemini):
 1. Download disable_lepton_kbd.sh to your Steam Frame
